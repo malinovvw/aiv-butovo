@@ -1,0 +1,28 @@
+{
+  "verified": "2026-12-17",
+  "source": "https://yandex.ru/maps/org/aiv/1783691504/",
+  "name": "Аив",
+  "address": "Москва, ул. Знаменские Садки, 1Б",
+  "phone": "+7 (919) 729-80-92",
+  "hours": "Пн–Пт 10:00–20:00; Сб 10:00–18:00; Вс — выходной",
+  "confirmedFeatures": [
+    "Изготовление ключей",
+    "Ремонт сумок и чемоданов"
+  ],
+  "photos": [
+    {
+      "file": "photo-1.webp",
+      "source": "https://avatars.mds.yandex.net/get-altay/6375058/2a00000190ee771576bb6003379700ba12f5/XXL_height"
+    },
+    {
+      "file": "photo-2.webp",
+      "source": "https://avatars.mds.yandex.net/get-altay/13220782/2a00000192a481546a3aff6904f0465c4ab8/XXL_height"
+    },
+    {
+      "file": "photo-3.webp",
+      "source": "https://avatars.mds.yandex.net/get-altay/14675673/2a000001947f86cd791820eed6ea31c95f69/XXL_height"
+    }
+  ],
+  "logo": "https://avatars.mds.yandex.net/get-altay/13916077/2a000001959eaeb4fd93c882854390028b27/S",
+  "notes": "Only confirmed Yandex Maps facts. No unverified prices or review quotations. Original My Ryadom and first batch unchanged."
+}
